@@ -1,0 +1,27 @@
+/* Wordlink — page chrome only. The game itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #23201b; }
+body {
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  color: #f7f1e3;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main { padding: 16px; text-align: center; }
+canvas {
+  display: block;
+  width: min(960px, 96vw);
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  background: #f7f1e3;
+}
+.hint {
+  margin: 14px auto 0;
+  max-width: 960px;
+  font-size: 14px;
+  color: #c9bfa8;
+}
